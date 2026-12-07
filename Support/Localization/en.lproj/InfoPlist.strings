@@ -1,0 +1,3 @@
+"NSAppleEventsUsageDescription" = "To show the browser's active tab on its tile in the panel.";
+"NSCalendarsFullAccessUsageDescription" = "To show upcoming events in the widget panel.";
+"NSRemindersFullAccessUsageDescription" = "To show today's reminders in the widget panel.";
